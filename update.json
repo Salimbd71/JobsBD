@@ -1,0 +1,10 @@
+{
+  "JobsBD": [
+    {
+      "name": "JobsBD",
+      "package": "com.slm.jobsbd",
+      "version": "1.0.0",
+      "apk_url": "https://github.com/username/my-apps/raw/main/MyApp.apk"
+    }
+  ]
+}
